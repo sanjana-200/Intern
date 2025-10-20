@@ -1,0 +1,14 @@
+{
+  "name": "fullstack-auth-dashboard",
+  "version": "1.0.0",
+  "description": "Scalable Web App with Authentication & Dashboard",
+  "scripts": {
+    "install-all": "npm install && cd frontend && npm install",
+    "dev": "concurrently \"npm run server\" \"npm run client\"",
+    "server": "cd backend && npm run dev",
+    "client": "cd frontend && npm run dev"
+  },
+  "keywords": ["fullstack", "authentication", "dashboard"],
+  "author": "",
+  "license": "MIT"
+}
